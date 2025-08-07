@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="imc.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Calculadora IMC</h1>
+        <div class="container_imc">
+            <div class="container_formes">
+                <p>Peso em kg</p>
+                <div class="imc">
+                    <i class="material-symbols-outlined">weight</i>
+                    <input type="number" id="Ikg">
+                    <label for="IKg">Kg</label>
+                </div>
+            </div>
+
+            <div class="container_formes">
+                <p>Altura em metros</p>
+                <div class="imc">
+                    <i class="material-symbols-outlined">straighten</i>
+                    <input type="number" id="Ialtura">
+                    <label for="Ialtura">m</label>
+                </div>
+            </div>
+
+            <button class="botao" onclick="Calcular()">Calcular</button>
+
+            <div id="resultado_final">
+            </div>
+
+        </div>
+    </div>
+    <script src="imc.js"></script>
+</body>
+
+</html>
